@@ -1,0 +1,33 @@
+{
+"version": "1.0",
+"baseImageUrl": "https://raw.githubusercontent.com/Fjfjffj/my-blocks/main/images/",
+"blocks": [
+{
+"id": "w1",
+"name": "خشب خام",
+"img": "w1.png",
+"type": "wood_raw",
+"spawn": "above_grass",
+"rate": 0.4,
+"initialCount": 64
+},
+{
+"id": "w2",
+"name": "خشب محلل",
+"img": "w2.png",
+"type": "wood_done",
+"spawn": "none",
+"rate": 0.0,
+"initialCount": 64
+},
+{
+"id": "o1",
+"name": "معدن تحت الحجر",
+"img": "o1.png",
+"type": "ore",
+"spawn": "random_under_stone",
+"rate": 0.05,
+"initialCount": 32
+}
+]
+}
