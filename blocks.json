@@ -1,7 +1,25 @@
 {
-"version": "1.0",
+"version": "1.1",
 "baseImageUrl": "https://raw.githubusercontent.com/Fjfjffj/my-blocks/main/images/",
 "blocks": [
+{
+"id": "g1",
+"name": "عشب",
+"img": "g1.png",
+"type": "grass",
+"spawn": "surface",
+"rate": 1.0,
+"initialCount": 64
+},
+{
+"id": "s1",
+"name": "حجر",
+"img": "s1.png",
+"type": "stone",
+"spawn": "under_grass",
+"rate": 1.0,
+"initialCount": 64
+},
 {
 "id": "w1",
 "name": "خشب خام",
@@ -22,7 +40,7 @@
 },
 {
 "id": "o1",
-"name": "معدن تحت الحجر",
+"name": "حديد",
 "img": "o1.png",
 "type": "ore",
 "spawn": "random_under_stone",
